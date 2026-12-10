@@ -3,6 +3,7 @@ import portrait from "./assets/sophie-portrait.webp";
 import aurelle from "./assets/aurelle.webp";
 import tracktrek from "./assets/tracktrek.webp";
 import commerce from "./assets/bad-rabbits.webp";
+import soleFusion from "./assets/solefusion.webp";
 import resume from "./assets/BaoNhi_resume.pdf";
 
 const projects = [
@@ -30,19 +31,30 @@ const projects = [
   },
   {
     index: "03",
-    name: "Commerce Platform",
+    name: "Bad Rabbits",
     label: "Cloud-deployed web application",
-    description: "A full-stack shopping experience with JWT authentication, catalog filtering, pagination, and an administrator dashboard.",
+    description: "A full-stack shopping experience with catalog filtering, pagination, and protected administrative access.",
     stack: ["React", "Node.js", "MySQL", "AWS"],
     href: "https://github.com/sophieLe256/Web-project",
     accent: "amber",
     image: commerce,
     imageAlt: "Funny Bunny storefront, product catalog, account screens, and checkout",
   },
+  {
+    index: "04",
+    name: "SoleFusion Hub",
+    label: "Flutter mobile shopping app",
+    description: "A mobile sneaker storefront with Firebase sign-in, product browsing, favorites, a shopping cart, and order history.",
+    stack: ["Flutter", "Dart", "Firebase Authentication"],
+    href: "https://github.com/sophieLe256/mobile_final_app_project",
+    accent: "teal",
+    image: soleFusion,
+    imageAlt: "SoleFusion Hub mobile app screenshots from the project README",
+  },
 ];
 
 const capabilities = [
-  ["Frontend", "React, Angular, JavaScript, TypeScript, responsive UI, accessibility"],
+  ["Frontend", "React, Angular, JavaScript, TypeScript, Flutter, responsive UI, accessibility"],
   ["Backend", "Java, C#, ASP.NET Core, Node.js, Python, REST APIs, EF Core"],
   ["Cloud & delivery", "Azure, AWS, Docker, GitHub Actions, CI/CD, architecture analysis"],
   ["Data", "SQL, MySQL, Cloudflare D1, database design, query analysis"],
@@ -137,6 +149,16 @@ function App() {
                 <li>Translate technical findings into architecture diagrams, migration recommendations, and implementation-ready work items.</li>
                 <li>Contribute to CI/CD, Azure authentication, performance analysis, and cross-functional project delivery.</li>
               </ul>
+              <article className="timeline-entry">
+                <div className="role-head">
+                  <div><span>Mar – May 2025</span><h3>MEAN Stack Developer Intern</h3><p>Antra, Inc. · Remote</p></div>
+                  <b aria-hidden="true">AN</b>
+                </div>
+                <ul>
+                  <li>Implemented full-stack features connecting Angular interfaces to Node.js and Express APIs backed by MongoDB.</li>
+                  <li>Worked with developers and mentors through sprint planning and peer code reviews to refine features.</li>
+                </ul>
+              </article>
             </div>
             <div className="cert-card">
               <p className="kicker">Credentials</p>
