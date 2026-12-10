@@ -1,5 +1,8 @@
 import "./App.css";
-import portrait from "./assets/about.png";
+import portrait from "./assets/sophie-portrait.webp";
+import aurelle from "./assets/aurelle.webp";
+import tracktrek from "./assets/tracktrek.webp";
+import commerce from "./assets/bad-rabbits.webp";
 import resume from "./assets/BaoNhi_resume.pdf";
 
 const projects = [
@@ -11,15 +14,19 @@ const projects = [
     stack: ["React", "TypeScript", "Cloudflare D1", "Drizzle", "GitHub Actions"],
     href: "https://github.com/sophieLe256/Aruelle-Nail-Louge",
     accent: "plum",
+    image: aurelle,
+    imageAlt: "Aurelle Nail Lounge homepage with salon photography and online booking links",
   },
   {
     index: "02",
     name: "TrackTrek",
-    label: "Collaborative route planning",
+    label: "Courier tracking and route planning",
     description: "A Georgia State capstone application combining interactive maps, optimized routes, notifications, and authenticated user workflows.",
     stack: ["React", "Django", "Google Maps", "REST APIs"],
     href: "https://github.com/sophieLe256/CSC-SWE-Group3",
     accent: "blue",
+    image: tracktrek,
+    imageAlt: "TrackTrek capstone poster with a preview of the courier tracking website",
   },
   {
     index: "03",
@@ -29,6 +36,8 @@ const projects = [
     stack: ["React", "Node.js", "MySQL", "AWS"],
     href: "https://github.com/sophieLe256/Web-project",
     accent: "amber",
+    image: commerce,
+    imageAlt: "Funny Bunny storefront, product catalog, account screens, and checkout",
   },
 ];
 
@@ -81,7 +90,7 @@ function App() {
             </div>
           </div>
           <div className="hero-visual" aria-label="Portrait of Sophie Le">
-            <div className="portrait-frame"><img src={portrait} alt="Sophie Le, software engineer" /></div>
+            <div className="portrait-frame"><img src={portrait} alt="Sophie Le, software engineer" width="800" height="1025" fetchPriority="high" /></div>
             <div className="availability"><i /> Open to Atlanta & remote opportunities</div>
             <div className="orbit orbit-one" />
             <div className="orbit orbit-two" />
@@ -101,9 +110,10 @@ function App() {
             {projects.map((project) => (
               <article className={`project-card ${project.accent}`} key={project.name}>
                 <div className="project-top"><span>{project.index}</span><span>{project.label}</span></div>
-                <div className="project-art" aria-hidden="true">
-                  <div className="window"><i /><i /><i /><b>{project.name.split(" ")[0]}</b><small>{project.label}</small></div>
-                </div>
+                <a className="project-art" href={project.image} target="_blank" rel="noreferrer" aria-label={`Open full-size ${project.name} project image (new tab)`}>
+                  <img src={project.image} alt={project.imageAlt} loading="lazy" decoding="async" />
+                  <span className="project-image-caption" aria-hidden="true">View image <ExternalIcon /></span>
+                </a>
                 <div className="project-copy">
                   <h3>{project.name}</h3>
                   <p>{project.description}</p>
