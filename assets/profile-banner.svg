@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-labelledby="title desc">
+<title id="title">Bao Nhi (Sophie) Le</title>
+<desc id="desc">Associate Software Engineer | Cloud &amp; Application Modernization</desc>
+<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5B2A86"/><stop offset=".51" stop-color="#2563EB"/><stop offset="1" stop-color="#0B7DB5"/></linearGradient></defs>
+<path fill="url(#brand)" d="M0 0h1200v129c-143-17-213 31-359 28-161-3-203-35-372-20C281 155 138 184 0 150Z"/>
+<path fill="#fff" opacity=".14" d="M0 118c223 65 329-32 532-14 192 17 332 67 668 1v28c-318 57-496 11-668-1C317 113 213 199 0 151Z"/>
+<g fill="#fff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+<text x="600" y="65" font-size="49" font-weight="700">Bao Nhi (Sophie) Le</text>
+<text x="600" y="105" font-size="24" font-weight="600">Associate Software Engineer | Cloud &amp; Application Modernization</text>
+</g>
+</svg>

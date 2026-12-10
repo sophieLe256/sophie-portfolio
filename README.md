@@ -1,15 +1,15 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:5B2A86,50:2563EB,100:0EA5E9&section=header&text=Sophie%20Le&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Cloud%20%26%20Application%20Modernization&descAlignY=58&descSize=16" alt="Sophie Le profile banner" />
+<img width="100%" src="assets/profile-banner.svg" alt="Bao Nhi (Sophie) Le — Associate Software Engineer" />
 
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/102685323?v=4" width="145" alt="Sophie Le" />
+  <img src="https://avatars.githubusercontent.com/u/102685323?v=4" width="145" alt="Bao Nhi (Sophie) Le" />
   <br/><br/>
   <a href="https://www.linkedin.com/in/sophie-le-1a2614201/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=sophiele256&label=Profile%20views&color=6f42c1&style=for-the-badge" alt="Profile views" />
 </div>
 
-## Hi, I'm Sophie 👋
+## Hi, I'm Bao Nhi (Sophie) Le 👋
 
-I'm an **Applications Consultant and full-stack developer** focused on building reliable software, modernizing enterprise applications, and delivering cloud-ready solutions.
+I'm an **Associate Software Engineer at Capgemini** focused on building reliable software, modernizing enterprise applications, and delivering cloud-ready solutions.
 
 - 💼 Contributing to enterprise application modernization, cloud architecture, code assessment, CI/CD, authentication, database performance, and deployment work
 - ☁️ **Microsoft Certified: Azure Developer Associate (AZ-204)** and **Azure Fundamentals (AZ-900)**
@@ -98,9 +98,10 @@ President's List · Dean's List · STEM Scholar
 ---
 
 <div align="center">
+  <p>Recruiting inquiries: <a href="mailto:ble20304@gmail.com">ble20304@gmail.com</a></p>
   <strong>Let's build dependable software that solves real problems.</strong>
   <br/>
   <sub>Full-stack development · Cloud engineering · Application modernization · AI systems</sub>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:5B2A86,50:2563EB,100:0EA5E9&section=footer" alt="" />
+<img width="100%" src="assets/profile-footer.svg" alt="" />

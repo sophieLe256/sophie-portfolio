@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90">
+<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5B2A86"/><stop offset=".51" stop-color="#2563EB"/><stop offset="1" stop-color="#0B7DB5"/></linearGradient></defs>
+<path fill="url(#brand)" d="M0 39c179 45 322-38 500-18 183 20 281 53 457 31 94-12 165-35 243-33v71H0Z"/>
+<path fill="#fff" opacity=".14" d="M0 52c203 47 338-42 506-17 177 26 347 73 694-5v19C897 116 685 80 502 59 318 37 187 113 0 67Z"/>
+</svg>

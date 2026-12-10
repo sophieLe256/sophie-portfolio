@@ -72,24 +72,24 @@ function App() {
   return (
     <div className="site-shell">
       <header className="nav-wrap">
-        <a className="brand" href="#top" aria-label="Sophie Le home">
-          <span>SL</span><strong>Sophie Le</strong>
+        <a className="brand" href="#top" aria-label="Bao Nhi (Sophie) Le home">
+          <span>SL</span><strong>Bao Nhi (Sophie) Le</strong>
         </a>
         <nav aria-label="Primary navigation">
           <a href="#work">Work</a>
           <a href="#experience">Experience</a>
           <a href="#about">About</a>
         </nav>
-        <a className="nav-cta" href="mailto:sophie.le304@outlook.com">Let’s talk <ArrowIcon /></a>
+        <a className="nav-cta" href="mailto:ble20304@gmail.com">Let’s talk <ArrowIcon /></a>
       </header>
 
       <main id="top">
         <section className="hero section-pad">
           <div className="hero-copy">
-            <p className="kicker"><span /> Software engineer · Cloud-minded builder</p>
+            <p className="kicker"><span /> Associate Software Engineer · Cloud-minded builder</p>
             <h1>I design and build <em>thoughtful</em> digital products.</h1>
             <p className="hero-lede">
-              I’m Sophie, a full-stack engineer and consultant turning complex business needs into clear, reliable web experiences—from polished interfaces to cloud-ready systems.
+              I’m Bao Nhi (Sophie) Le, an associate software engineer building reliable web experiences—from polished interfaces to cloud-ready systems.
             </p>
             <div className="hero-actions">
               <a className="button primary" href="#work">Explore my work <ArrowIcon /></a>
@@ -101,8 +101,8 @@ function App() {
               <div><strong>Full stack</strong><span>UI to cloud</span></div>
             </div>
           </div>
-          <div className="hero-visual" aria-label="Portrait of Sophie Le">
-            <div className="portrait-frame"><img src={portrait} alt="Sophie Le, software engineer" width="800" height="1025" fetchPriority="high" /></div>
+          <div className="hero-visual" aria-label="Portrait of Bao Nhi (Sophie) Le">
+            <div className="portrait-frame"><img src={portrait} alt="Bao Nhi (Sophie) Le, software engineer" width="800" height="1025" fetchPriority="high" /></div>
             <div className="availability"><i /> Open to Atlanta & remote opportunities</div>
             <div className="orbit orbit-one" />
             <div className="orbit orbit-two" />
@@ -143,7 +143,7 @@ function App() {
           </div>
           <div className="experience-grid">
             <div className="timeline-card">
-              <div className="role-head"><div><span>2026 — Present</span><h3>Applications Consultant</h3><p>Capgemini · Nashville, TN</p></div><b>CG</b></div>
+              <div className="role-head"><div><span>2026 — Present</span><h3>Associate Software Engineer</h3><p>Capgemini · Nashville, TN</p></div><b>CG</b></div>
               <ul>
                 <li>Support enterprise modernization work across application, data, infrastructure, and delivery teams.</li>
                 <li>Translate technical findings into architecture diagrams, migration recommendations, and implementation-ready work items.</li>
@@ -185,7 +185,7 @@ function App() {
         <section className="contact section-pad" id="contact">
           <p className="kicker">Let’s build something useful</p>
           <h2>Have a role, idea, or<br />interesting problem?</h2>
-          <a href="mailto:sophie.le304@outlook.com">sophie.le304@outlook.com <ArrowIcon /></a>
+          <a href="mailto:ble20304@gmail.com">ble20304@gmail.com <ArrowIcon /></a>
           <div className="contact-links">
             <a href="https://github.com/sophieLe256" target="_blank" rel="noreferrer">GitHub</a>
             <a href="https://www.linkedin.com/in/sophie-le-1a2614201/" target="_blank" rel="noreferrer">LinkedIn</a>
@@ -194,7 +194,7 @@ function App() {
         </section>
       </main>
 
-      <footer><span>© {new Date().getFullYear()} Sophie Le</span><span>Designed with intention. Built with React.</span><a href="#top">Back to top ↑</a></footer>
+      <footer><span>© {new Date().getFullYear()} Bao Nhi (Sophie) Le</span><span>Designed with intention. Built with React.</span><a href="#top">Back to top ↑</a></footer>
     </div>
   );
 }
