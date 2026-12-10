@@ -18,7 +18,7 @@ const projects = [
     label: "Collaborative route planning",
     description: "A Georgia State capstone application combining interactive maps, optimized routes, notifications, and authenticated user workflows.",
     stack: ["React", "Django", "Google Maps", "REST APIs"],
-    href: "https://github.com/sophieLe256/GSU_ReviewHub",
+    href: "https://github.com/sophieLe256/CSC-SWE-Group3",
     accent: "blue",
   },
   {
