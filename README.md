@@ -1,70 +1,50 @@
-# Getting Started with Create React App
+# Sophie Le — Software Engineering Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive React portfolio for **Bao Nhi (Sophie) Le**, showcasing full-stack projects, enterprise application modernization work, and Azure credentials.
 
-## Available Scripts
+**[Live portfolio](https://sophie-portfolio-one.vercel.app/)** · **[GitHub profile](https://github.com/sophieLe256)** · **[LinkedIn](https://www.linkedin.com/in/sophie-le-1a2614201/)**
 
-In the project directory, you can run:
+## What’s on the site
 
-### `npm start`
+- **Selected Work:** Four project cards with real screenshots or artwork from their repositories. Select an image to open a larger version.
+- **Experience & credentials:** Capgemini application modernization work, an Antra MEAN stack internship, Azure certifications, and a computer science degree from Georgia State University.
+- **Résumé & contact:** A downloadable résumé and direct contact links.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Featured projects
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Aurelle Nail Lounge](https://github.com/sophieLe256/Aruelle-Nail-Louge) | Salon booking with live availability, conflict checks, and appointment management | React, TypeScript, Cloudflare D1, Drizzle ORM |
+| [TrackTrek](https://github.com/sophieLe256/CSC-SWE-Group3) | Courier tracking capstone with map-based routes, delivery notifications, and authentication | React, Django, Google Maps |
+| [Bad Rabbits](https://github.com/sophieLe256/Web-project) | E-commerce catalog with filtering, pagination, and a protected admin dashboard | React, Node.js, MySQL, AWS |
+| [SoleFusion Hub](https://github.com/sophieLe256/mobile_final_app_project) | Mobile sneaker storefront with sign-in, favorites, a cart, and order history | Flutter, Dart, Firebase |
 
-### `npm test`
+## Run locally
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Use **Node.js 22** and npm, matching the GitHub Actions workflow.
 
-### `npm run build`
+```bash
+git clone https://github.com/sophieLe256/sophie-portfolio.git
+cd sophie-portfolio
+npm ci
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Open [http://localhost:3000](http://localhost:3000). No API keys or database are needed to run the portfolio itself.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Test and build
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm test -- --watchAll=false
+npm run build
+```
 
-### `npm run eject`
+The production build is written to `build/`. [Portfolio CI](.github/workflows/ci.yml) installs dependencies, runs the tests, and builds the app on pull requests targeting `main` and pushes to `main`. The live portfolio is hosted on Vercel.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Source guide
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+| Path | Purpose |
+| --- | --- |
+| [`src/App.js`](src/App.js) | Page sections, project data, experience, and contact links |
+| [`src/App.css`](src/App.css) | Portfolio styles and responsive layout |
+| [`src/assets/`](src/assets/) | Portrait, project images, and résumé |
